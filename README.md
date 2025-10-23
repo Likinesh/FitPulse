@@ -1,21 +1,72 @@
-# FitPulse
-Problem Statement Name: Workout Tracker
+# 🏋️‍♂️ FitPulse — Fitness Tracking Web App
 
-Team Name: UI
-Team Members Name: 
-1.Kommareddy Likith Krishnasai
-2.Syed Ubed
-3.Usirikayala Likhith
+**FitPulse** is a full-stack fitness tracking web application that helps users monitor their workouts, meals, and calorie intake effortlessly.
 
-Features:
-1.Account Creation with personal information
-2.Recording exercises
-3.Provides various types of exercise in according with area of workout
-4.track progess througn user input
-5.Show schedule of user 
+---
 
-Tech Stack:
-1.Expressjs
-2.SQL
-3.EJS
-4.CSS
+## ✨ Features
+
+- 🔐 **User Authentication** — Secure login and signup system.  
+- 🏋️ **Exercise Tracking** — Add daily workouts with automatic calorie calculations.  
+- 🍎 **Meal Logging** — Log meals and view estimated calorie intake.  
+- 📊 **Progress Analytics** — Visual charts showing calories burned, consumed, and goals achieved.  
+- 🎯 **Goal Management** — Set and track daily or weekly fitness goals.  
+- ⏰ **Reminders & Alerts** — Stay consistent with workout and meal reminders.  
+- 📱 **Responsive UI** — Fully optimized for mobile and desktop screens.  
+
+---
+
+## 🧩 Tech Stack
+
+**Frontend:**  
+- React.js  
+- Tailwind CSS  
+- Axios  
+
+**Backend:**  
+- Node.js  
+- Express.js  
+- MongoDB (via Mongoose)  
+
+**Other Tools:**  
+- JWT for Authentication  
+- Chart.js / Recharts for Analytics  
+- bcrypt for Password Hashing  
+
+---
+🗂️ Folder Structure
+```
+FitPulse/
+├── backend/
+│   ├── routes/
+│   ├── models/
+│   ├── controllers/
+│   ├── middleware/
+│   ├── .env
+│   └── server.js
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── hooks/
+│   │   ├── utils/
+│   │   └── App.jsx
+│   ├── public/
+│   ├── .env
+│   └── vite.config.js
+│
+└── README.md
+
+```
+
+📅 Future Enhancements
+```
+🧾 Add custom meal and exercise categories
+
+🔔 Integrate notification system for reminders
+
+🧠 Add weekly progress summaries
+
+🌙 Add dark/light mode toggle
+```
